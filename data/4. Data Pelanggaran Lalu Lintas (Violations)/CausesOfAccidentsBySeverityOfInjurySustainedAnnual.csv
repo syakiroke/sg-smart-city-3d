@@ -1,0 +1,116 @@
+DataSeries,2025,2024,2023,2022,2021,2020,2019,2018,2017,2016,2015,2014,2013,2012
+"Road Traffic Accidents (Fatal) Attributed To Drivers, Riders Or Cyclists",153,128,122,94,99,86,114,96,94,117,139,139,161,175
+    Changing Lane Without Due Care,3,4,7,4,2,1,5,2,3,4,6,4,53,6
+    Disobeying Traffic Light Signals Resulting In Accident With Vehicle,8,4,8,0,1,2,1,3,1,3,2,4,38,9
+    Driving Under The Influence Of Alcohol,2,1,3,8,5,13,7,8,10,2,1,1,15,3
+    Failing To Give Way To Traffic With Right Of Way,2,1,6,7,7,12,8,4,1,8,6,14,7,9
+    Failing To Have Proper Control,42,46,32,18,33,25,35,23,18,36,48,40,5,50
+    Failing To Keep A Proper Lookout,77,52,40,37,36,20,41,38,32,41,57,55,8,59
+    Following Too Close To Vehicle In Front,1,0,0,0,0,0,0,0,2,1,1,1,6,1
+    Overtaking Without Due Care,0,1,1,3,1,1,2,0,1,2,2,1,3,1
+    Turning Vehicle & Failing To Give Way To Pedestrian During Green Man,0,1,4,3,2,1,4,3,6,6,1,2,2,4
+    Turning Without Due Care,2,2,0,0,2,2,1,3,1,4,1,4,23,2
+    Turning Vehicle & Failing To Give Way To Pedestrian During Red Man,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+    Failing To Give Way To Pedestrian At Zebra Crossing,0,0,2,1,0,0,1,0,2,0,0,0,0,0
+    Skidding Due To Excessive Speed,0,0,0,0,0,0,0,0,4,0,1,1,0,0
+    Disobeying Traffic Signs,0,0,1,3,0,2,0,0,1,0,0,0,0,0
+    Opening Vehicle Doors Or Causing/Permitting The Opening Of Vehicle Doors,0,0,0,0,0,0,0,0,2,0,0,1,0,0
+    Vehicle Sliding Forward/Backward On A Slope,0,0,0,0,0,0,0,0,1,1,1,0,0,0
+    Forming Up Incorrectly When Turning,0,0,0,0,0,0,0,0,0,1,1,2,0,0
+    Fatigue Or Illness,1,1,1,0,0,0,0,2,0,0,0,1,0,0
+    Driving/Riding Against Flow Of Traffic,0,0,1,0,0,1,0,0,0,0,2,1,0,0
+    Parking In A Position Likely To Cause Danger,0,0,0,0,0,1,0,0,0,0,0,2,0,0
+    Reversing Negligently,3,0,0,0,0,0,0,0,0,1,1,0,0,0
+    Driving On Road Shoulder,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+    Parking At Road Shoulder,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+    Cycling In A Disorderly Manner,2,2,6,3,2,0,0,3,0,na,na,na,na,na
+    Exceeding Road/Vehicle Speed Limit,3,0,1,0,1,0,1,0,2,1,0,1,na,na
+    Disobeying Traffic Light Signals Resulting In Accident With Pedestrian,0,2,0,3,1,0,1,1,2,1,0,0,na,na
+    Failing To Give Way To Cyclist At Zebra Crossing,0,4,1,1,1,1,1,0,0,na,na,na,na,na
+    Cycling Across A Signalised Pedestrian Crossing During Red Man,3,1,2,1,1,0,3,2,0,na,na,na,na,na
+    Turning Vehicle & Failing To Give Way To Cyclist During Green Man,3,1,1,0,1,0,0,1,0,na,na,na,na,na
+"    Other Causes Attributed To Drivers, Riders Or Pedal Cyclists",0,4,5,1,3,4,3,3,4,5,8,4,1,31
+    Driving Under The Influence Of Drugs/Intoxicated Substances,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Road Traffic Accidents (Fatal) Accidents Attributed To Pedestrians,14,9,20,23,10,9,26,13,14,17,21,18,25,26
+    Carrying Out Work On The Road Without Proper Attire Or Sufficient Warning Signs,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+    Crossing Heedless Of Traffic,4,2,5,3,3,4,9,5,6,3,5,6,10,10
+    Crossing In Front Or Behind A Vehicle Which Obstructs View,0,1,2,3,1,0,3,0,0,1,3,3,1,2
+    Crossing Within Pedestrian Crossing When Red Man Lighted,2,4,4,11,2,3,7,1,4,6,4,2,2,6
+    Failing To Use Available Pedestrian Crossing,6,1,3,1,3,2,0,3,2,5,6,0,3,2
+    Playing On The Road Or Carpark,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+    Under The Influence Of Alcohol,0,0,0,0,0,0,2,0,0,0,1,1,3,1
+    Under The Influence Of Drugs/Intoxicated Substance,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+    Other Causes Of Accidents Attributed To Pedestrians,2,1,6,5,1,0,3,4,2,2,2,5,6,3
+Road Traffic Accidents (Fatal) Accidents Attributed To PMD Users,1,0,2,0,2,0,2,1,1,na,na,na,na,na
+    Using PMD To Travel On Road,1,0,0,0,0,0,2,0,0,na,na,na,na,na
+    Crossing Within Pedestrian Crossing When Red Man Lighted,0,0,2,0,2,0,0,1,1,na,na,na,na,na
+    Crossing Heedless Of Traffic,0,0,0,0,0,0,0,0,0,na,na,na,na,na
+    Crossing In Front Or Behind A Vehicle Which Obstructs View,0,0,0,0,0,0,0,0,0,na,na,na,na,na
+    Playing On The Road Or Carpark,0,0,0,0,0,0,0,0,0,na,na,na,na,na
+    Failing To Use Available Pedestrian Crossing,0,0,0,0,0,0,0,0,0,na,na,na,na,na
+    Under The Influence Of Alcohol,0,0,0,0,0,0,0,0,0,na,na,na,na,na
+    Other Causes Of Accidents Attributed To Pedestrians,0,0,0,0,0,0,0,0,0,na,na,na,na,na
+Road Traffic Accidents (Fatal) Accidents Due To Other Causes,5,1,0,3,5,4,8,0,2,4,2,13,21,30
+    Causes Attributed To Road Conditions,0,0,0,0,0,0,3,0,0,1,0,1,3,4
+    Causes Attributed To Vehicles,0,1,0,0,0,0,0,0,2,0,1,0,3,3
+    Other Causes,5,0,0,3,5,4,5,0,0,3,1,12,15,23
+"Road Traffic Accidents (Injury) Accidents Attributed To Drivers, Riders Or Cyclists",7569,4402,5155,5738,5253,4001,4758,4545,4725,6085,6534,6665,6274,6816
+    Changing Lane Without Due Care,678,492,457,325,332,213,347,355,411,497,617,569,465,498
+    Disobeying Traffic Light Signals Resulting In Accident With Vehicle,168,87,92,125,126,104,142,106,111,112,161,227,208,237
+    Driving Under The Influence Of Alcohol,69,83,108,97,140,95,145,152,9,29,56,98,119,115
+    Failing To Give Way To Traffic With Right Of Way,343,293,454,546,637,594,620,582,623,882,1038,1040,827,862
+    Failing To Have Proper Control,908,508,601,1128,939,726,689,695,745,1058,1163,1336,1180,1237
+    Failing To Keep A Proper Lookout,4243,2240,2585,2548,2043,1535,1948,1955,2076,2729,2580,2459,2398,2710
+    Following Too Close To Vehicle In Front,131,58,29,100,7,15,39,14,27,10,13,59,56,49
+    Overtaking Without Due Care,74,56,86,85,104,48,78,72,72,77,100,100,93,79
+    Turning Vehicle & Failing To Give Way To Pedestrian During Green Man,87,66,80,77,93,96,118,86,70,77,71,46,39,36
+    Turning Without Due Care,227,139,182,157,192,165,201,167,216,180,145,187,201,185
+    Failing To Give Way To Pedestrian At Zebra Crossing,49,33,35,32,49,37,62,38,44,44,50,31,na,na
+    Forming Up Incorrectly When Turning,15,11,7,15,8,3,3,2,7,1,0,8,na,na
+    Skidding Due To Excessive Speed,6,1,0,2,17,13,22,3,0,0,1,0,na,na
+    Disobeying Traffic Signs,30,23,35,24,21,21,17,18,23,26,15,24,na,na
+    Disobeying Traffic Light Signals Resulting In Accident With Pedestrian,27,11,15,13,13,15,27,23,10,16,31,33,na,na
+    Turning Vehicle & Failing To Give Way To Pedestrian During Red Man,2,1,3,2,3,0,1,9,13,9,14,6,na,na
+    Reversing Negligently,15,9,21,15,16,11,10,2,7,7,18,20,na,na
+    Fatigue Or Illness,18,12,21,26,14,8,11,5,3,6,6,3,na,na
+    Driving/Riding Against Flow Of Traffic,9,9,6,5,9,4,2,5,2,3,7,12,na,na
+    Opening Vehicle Doors Or Causing/Permitting The Opening Of Vehicle Doors,17,11,12,16,6,11,18,14,22,32,24,33,na,na
+    Turning Vehicle & Failing To Give Way To Cyclist During Green Man,19,11,20,29,42,25,31,17,0,na,na,na,na,na
+    Failing To Give Way To Cyclist At Zebra Crossing,93,52,52,79,94,60,32,31,0,na,na,na,na,na
+    Cycling Across A Signalised Pedestrian Crossing During Red Man,35,23,22,31,29,25,17,16,0,na,na,na,na,na
+    Cycling In A Disorderly Manner,158,74,110,140,137,57,42,46,1,na,na,na,na,na
+    Vehicle Sliding Forward/Backward On A Slope,4,4,0,2,1,1,4,4,4,2,3,6,na,na
+    Parking At Road Shoulder,1,0,1,1,1,3,1,0,0,0,2,0,na,na
+    Using A Mobile Phone While Driving,0,0,0,0,1,0,1,0,0,0,0,0,na,na
+    Parking In A Position Likely To Cause Danger,4,5,2,0,4,2,3,0,4,6,7,10,na,na
+    Driving Under The Influence Of Drugs/Intoxicated Substances,9,1,1,5,4,5,3,12,2,2,8,5,na,na
+    Driving On Road Shoulder,6,1,3,0,1,1,0,1,0,4,0,1,na,na
+    Exceeding Road/Vehicle Speed Limit,2,0,0,0,0,0,0,1,0,1,0,0,na,na
+    Turning Vehicle & Failing To Give Way To Cyclist During Red Man,0,0,0,0,0,0,0,2,0,na,na,na,na,na
+"    Other Causes Of Accidents Attributed To Drivers, Riders Or Pedal Cyclists",122,88,115,113,170,108,124,112,223,275,404,352,688,808
+Road Traffic Accidents (Injury) Accidents Attributed To Pedestrians,294,133,206,244,201,211,245,265,289,346,378,426,419,439
+    Carrying Out Work On The Road Without Proper Attire Or Sufficient Warning Signs,1,0,0,2,0,2,0,3,0,0,6,0,0,2
+    Crossing Heedless Of Traffic,108,50,64,78,49,58,65,55,76,110,139,173,176,162
+    Crossing In Front Or Behind A Vehicle Which Obstructs View,30,15,24,31,23,21,37,50,50,44,25,25,32,36
+    Crossing Within Pedestrian Crossing When Red Man Lighted,60,21,34,40,34,42,38,47,41,41,43,51,46,63
+    Failing To Use Available Pedestrian Crossing,31,14,18,33,39,33,29,38,45,39,39,39,38,42
+    Playing On The Road Or Carpark,0,0,2,2,0,2,0,0,1,0,2,2,2,4
+    Under The Influence Of Alcohol,2,1,3,3,2,2,3,3,2,3,3,1,3,2
+    Under The Influence Of Drugs/Intoxicated Substance,1,0,0,1,2,0,0,0,1,0,0,1,0,0
+    Using PMD To Travel On Road,0,0,0,0,0,0,0,0,2,2,na,na,na,na
+    Other Causes Of Accidents Attributed To Pedestrians,61,32,61,54,52,51,73,69,71,107,121,134,122,128
+Road Traffic Accidents (Injury) Attributed To PMD Users,40,19,30,30,17,35,85,49,50,na,na,na,na,na
+    Using PMD To Travel On Road,14,3,10,10,7,16,30,19,17,na,na,na,na,na
+    Crossing Within Pedestrian Crossing When Red Man Lighted,10,5,10,3,2,5,14,9,11,na,na,na,na,na
+    Crossing Heedless Of Traffic,10,8,2,5,5,2,11,6,4,na,na,na,na,na
+    Crossing In Front Or Behind A Vehicle Which Obstructs View,0,0,1,0,0,1,1,3,2,na,na,na,na,na
+    Playing On The Road Or Carpark,0,0,0,1,0,0,1,0,0,na,na,na,na,na
+    Failing To Use Available Pedestrian Crossing,0,0,0,1,0,0,0,1,1,na,na,na,na,na
+    Under The Influence Of Alcohol,0,0,1,0,0,0,0,1,0,na,na,na,na,na
+    Carrying Out Work On The Road Without Proper Attire Or Sufficient Warning Signs,0,0,0,1,0,0,0,0,0,na,na,na,na,na
+    Other Causes Of Accidents Attributed To Pedestrians,5,3,6,9,3,11,28,10,15,na,na,na,na,na
+    Under The Influence Of Drug/Intoxicated Substance,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Road Traffic Accidents (Injury) Accidents Due To Other Causes,17,9,4,38,35,56,51,58,37,23,60,58,92,80
+    Causes Attributed To Road Conditions,2,2,0,4,5,4,2,1,5,0,8,8,13,11
+    Causes Attributed To Vehicles,5,3,0,9,9,13,16,8,8,5,10,9,26,17
+    Other Causes,10,4,4,25,21,39,33,49,24,18,42,41,53,52

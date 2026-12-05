@@ -1,0 +1,182 @@
+[
+  {
+    "type": "normalized_geojson",
+    "source_file": "data\\1. Data Spasial & Referensi Master (Statis  Periodik)\\NationalMapPolygon.geojson",
+    "output_file": "public\\data\\geojson\\nationalmappolygon.geojson",
+    "url_path": "/data/geojson/nationalmappolygon.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 1583
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\Shapefile\\Arrow Marking.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile\\arrow_marking.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile/arrow_marking.geojson",
+    "original_crs": "PROJCS[\"SVY21\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",1.36666666666667],PARAMETER[\"central_meridian\",103.833333],PARAMETER[\"scale_factor\",1],PARAMETER[\"false_easting\",28001.642],PARAMETER[\"false_northing\",38744.572],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "target_crs": "EPSG:4326",
+    "feature_count": 6
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\Shapefile\\Kerbline.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile\\kerbline.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile/kerbline.geojson",
+    "original_crs": "PROJCS[\"SVY21\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",1.36666666666667],PARAMETER[\"central_meridian\",103.833333],PARAMETER[\"scale_factor\",1],PARAMETER[\"false_easting\",28001.642],PARAMETER[\"false_northing\",38744.572],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "target_crs": "EPSG:4326",
+    "feature_count": 8
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\Shapefile\\Lane Marking.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile\\lane_marking.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile/lane_marking.geojson",
+    "original_crs": "PROJCS[\"SVY21\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",1.36666666666667],PARAMETER[\"central_meridian\",103.833333],PARAMETER[\"scale_factor\",1],PARAMETER[\"false_easting\",28001.642],PARAMETER[\"false_northing\",38744.572],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "target_crs": "EPSG:4326",
+    "feature_count": 28
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\Shapefile\\Traffic Sign.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile\\traffic_sign.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile/traffic_sign.geojson",
+    "original_crs": "PROJCS[\"SVY21\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",1.36666666666667],PARAMETER[\"central_meridian\",103.833333],PARAMETER[\"scale_factor\",1],PARAMETER[\"false_easting\",28001.642],PARAMETER[\"false_northing\",38744.572],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "target_crs": "EPSG:4326",
+    "feature_count": 3
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\ShapeFile(Interim)-NewSeletarLinkFlyover_22Jan2024\\BRIDGE\\ARROW MARKING\\ARROW MARKING.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile_interim_newseletarlinkflyover_22jan2024\\bridge\\arrow_marking\\arrow_marking.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile_interim_newseletarlinkflyover_22jan2024/bridge/arrow_marking/arrow_marking.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 75
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\ShapeFile(Interim)-NewSeletarLinkFlyover_22Jan2024\\BRIDGE\\CONCRETE BARRIER\\CONCRETE BARRIER.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile_interim_newseletarlinkflyover_22jan2024\\bridge\\concrete_barrier\\concrete_barrier.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile_interim_newseletarlinkflyover_22jan2024/bridge/concrete_barrier/concrete_barrier.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 8
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\ShapeFile(Interim)-NewSeletarLinkFlyover_22Jan2024\\BRIDGE\\KERB\\KERB.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile_interim_newseletarlinkflyover_22jan2024\\bridge\\kerb\\kerb.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile_interim_newseletarlinkflyover_22jan2024/bridge/kerb/kerb.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 19
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\ShapeFile(Interim)-NewSeletarLinkFlyover_22Jan2024\\BRIDGE\\LANE MARKING\\LANE MARKING.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile_interim_newseletarlinkflyover_22jan2024\\bridge\\lane_marking\\lane_marking.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile_interim_newseletarlinkflyover_22jan2024/bridge/lane_marking/lane_marking.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 1232
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\ShapeFile(Interim)-NewSeletarLinkFlyover_22Jan2024\\BRIDGE\\ROAD NAME\\ROAD NAME.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile_interim_newseletarlinkflyover_22jan2024\\bridge\\road_name\\road_name.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile_interim_newseletarlinkflyover_22jan2024/bridge/road_name/road_name.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 2
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\ShapeFile(Interim)-NewSeletarLinkFlyover_22Jan2024\\BRIDGE\\SIGN BOARDS\\SIGN BOARD.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile_interim_newseletarlinkflyover_22jan2024\\bridge\\sign_boards\\sign_board.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile_interim_newseletarlinkflyover_22jan2024/bridge/sign_boards/sign_board.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 638
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\ShapeFile(Interim)-NewSeletarLinkFlyover_22Jan2024\\ROAD\\ARROW MARKING\\ARROW MARKING.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile_interim_newseletarlinkflyover_22jan2024\\road\\arrow_marking\\arrow_marking.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile_interim_newseletarlinkflyover_22jan2024/road/arrow_marking/arrow_marking.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 234
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\ShapeFile(Interim)-NewSeletarLinkFlyover_22Jan2024\\ROAD\\CONCRETE BARRIER\\CONCRETE BARRIER.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile_interim_newseletarlinkflyover_22jan2024\\road\\concrete_barrier\\concrete_barrier.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile_interim_newseletarlinkflyover_22jan2024/road/concrete_barrier/concrete_barrier.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 2
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\ShapeFile(Interim)-NewSeletarLinkFlyover_22Jan2024\\ROAD\\KERB\\KERB.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile_interim_newseletarlinkflyover_22jan2024\\road\\kerb\\kerb.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile_interim_newseletarlinkflyover_22jan2024/road/kerb/kerb.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 941
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\ShapeFile(Interim)-NewSeletarLinkFlyover_22Jan2024\\ROAD\\LANE MARKING\\LANE MARKING.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile_interim_newseletarlinkflyover_22jan2024\\road\\lane_marking\\lane_marking.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile_interim_newseletarlinkflyover_22jan2024/road/lane_marking/lane_marking.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 4205
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\ShapeFile(Interim)-NewSeletarLinkFlyover_22Jan2024\\ROAD\\ROAD NAME\\ROAD NAME.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile_interim_newseletarlinkflyover_22jan2024\\road\\road_name\\road_name.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile_interim_newseletarlinkflyover_22jan2024/road/road_name/road_name.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 14
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\ShapeFile(Interim)-NewSeletarLinkFlyover_22Jan2024\\ROAD\\SIGN BOARD\\SIGN BOARD.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile_interim_newseletarlinkflyover_22jan2024\\road\\sign_board\\sign_board.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile_interim_newseletarlinkflyover_22jan2024/road/sign_board/sign_board.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 4454
+  },
+  {
+    "type": "converted_shp",
+    "source_file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Geospatial\\Planned Road Changes\\ShapeFile(Interim)-NewSeletarLinkFlyover_22Jan2024\\ROAD\\WORD MARKING\\WORD MARKING.shp",
+    "output_file": "public\\data\\geojson\\planned_road_changes\\shapefile_interim_newseletarlinkflyover_22jan2024\\road\\word_marking\\word_marking.geojson",
+    "url_path": "/data/geojson/planned_road_changes/shapefile_interim_newseletarlinkflyover_22jan2024/road/word_marking/word_marking.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 194
+  },
+  {
+    "type": "normalized_geojson",
+    "source_file": "data\\4. Data Pelanggaran Lalu Lintas (Violations)\\SingaporePoliceForceDigitalTrafficRedLightCameras.geojson",
+    "output_file": "public\\data\\geojson\\singaporepoliceforcedigitaltrafficredlightcameras.geojson",
+    "url_path": "/data/geojson/singaporepoliceforcedigitaltrafficredlightcameras.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 240
+  },
+  {
+    "type": "normalized_geojson",
+    "source_file": "data\\4. Data Pelanggaran Lalu Lintas (Violations)\\SingaporePoliceForceFixedSpeedCameras.geojson",
+    "output_file": "public\\data\\geojson\\singaporepoliceforcefixedspeedcameras.geojson",
+    "url_path": "/data/geojson/singaporepoliceforcefixedspeedcameras.geojson",
+    "original_crs": "EPSG:4326",
+    "target_crs": "EPSG:4326",
+    "feature_count": 20
+  }
+]

@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "traffic_sign",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "TYP_CD": "3111", "BEARG_NUM": 113.0, "SGNBD_HT_N": 0.0, "SGNBD_WDT_": 0.0, "MOUNT_MTD_": "Q", "SGN_CNT": 1, "LVL_NUM": 2, "RD_CD": "JUR00Z", "CATG_CD": "Information Traffic Sign" }, "geometry": { "type": "Point", "coordinates": [ 103.717184076872215, 1.356388906464799 ] } },
+{ "type": "Feature", "properties": { "TYP_CD": "3110", "BEARG_NUM": 320.0, "SGNBD_HT_N": 0.0, "SGNBD_WDT_": 0.0, "MOUNT_MTD_": "Q", "SGN_CNT": 1, "LVL_NUM": 2, "RD_CD": "JUR00Z", "CATG_CD": "Information Traffic Sign" }, "geometry": { "type": "Point", "coordinates": [ 103.717371840757892, 1.356236807174868 ] } },
+{ "type": "Feature", "properties": { "TYP_CD": "3179", "BEARG_NUM": 110.0, "SGNBD_HT_N": 0.0, "SGNBD_WDT_": 0.0, "MOUNT_MTD_": "Q", "SGN_CNT": 1, "LVL_NUM": 2, "RD_CD": "JUR00Z", "CATG_CD": "Information Traffic Sign" }, "geometry": { "type": "Point", "coordinates": [ 103.716028672661693, 1.356851322367343 ] } }
+]
+}

@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "arrow_marking",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "TYP_CD": "D", "BEARG_NUM": 115.0, "LVL_NUM": 2.0, "RD_CD": "JUR00Z" }, "geometry": { "type": "Point", "coordinates": [ 103.7168702800939, 1.356454211584646 ] } },
+{ "type": "Feature", "properties": { "TYP_CD": "D", "BEARG_NUM": 115.0, "LVL_NUM": 2.0, "RD_CD": "JUR00Z" }, "geometry": { "type": "Point", "coordinates": [ 103.71685892452706, 1.356425397140781 ] } },
+{ "type": "Feature", "properties": { "TYP_CD": "D", "BEARG_NUM": 110.0, "LVL_NUM": 2.0, "RD_CD": "JUR00Z" }, "geometry": { "type": "Point", "coordinates": [ 103.717158516739119, 1.356342731193064 ] } },
+{ "type": "Feature", "properties": { "TYP_CD": "D", "BEARG_NUM": 110.0, "LVL_NUM": 2.0, "RD_CD": "JUR00Z" }, "geometry": { "type": "Point", "coordinates": [ 103.71714715156196, 1.356308108933731 ] } },
+{ "type": "Feature", "properties": { "TYP_CD": "D", "BEARG_NUM": 140.0, "LVL_NUM": 2.0, "RD_CD": "JUR00Z" }, "geometry": { "type": "Point", "coordinates": [ 103.717330582647548, 1.356229875055334 ] } },
+{ "type": "Feature", "properties": { "TYP_CD": "D", "BEARG_NUM": 140.0, "LVL_NUM": 2.0, "RD_CD": "JUR00Z" }, "geometry": { "type": "Point", "coordinates": [ 103.717304492165979, 1.356206653384673 ] } }
+]
+}

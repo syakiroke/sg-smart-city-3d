@@ -1,0 +1,62 @@
+[
+  {
+    "format": "csv",
+    "file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Facts & Figures\\Electric Vehicles and Charging Points\\Electric_Vehicle_Charging_Points_Sep 2026.csv",
+    "rows": 11489
+  },
+  {
+    "format": "csv",
+    "file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Facts & Figures\\Road Infrastructure\\Street Lighting\\annual_street_lighting.csv",
+    "rows": 7
+  },
+  {
+    "format": "csv",
+    "file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Facts & Figures\\Road Infrastructure\\Total Kilometer of Cycling Path\\yearly_cycling_paths_km.csv",
+    "rows": 7
+  },
+  {
+    "format": "csv",
+    "file": "data\\2. Data Lalu Lintas & Kecepatan Realtime\\Facts & Figures\\Road Infrastructure\\Total Kilometer of Roads\\yearly_road_length_km.csv",
+    "rows": 84
+  },
+  {
+    "format": "csv",
+    "file": "data\\4. Data Pelanggaran Lalu Lintas (Violations)\\CausesOfAccidentsBySeverityOfInjurySustainedAnnual.csv",
+    "rows": 115
+  },
+  {
+    "format": "csv",
+    "file": "data\\4. Data Pelanggaran Lalu Lintas (Violations)\\RoadTrafficAccidentCasualtiesAnnual.csv",
+    "rows": 30
+  },
+  {
+    "format": "csv",
+    "file": "data\\4. Data Pelanggaran Lalu Lintas (Violations)\\RoadTrafficAccidentCasualtiesMonthly.csv",
+    "rows": 30
+  },
+  {
+    "format": "json",
+    "file": "data\\3. Data Kesehatan IoT, Aset Lapangan & InsidenAlarm\\EVCBatch\\EVCBatch.json",
+    "records": 1
+  },
+  {
+    "format": "json",
+    "file": "data\\3. Data Kesehatan IoT, Aset Lapangan & InsidenAlarm\\PubFloodAlerts\\PubFloodAlerts.json",
+    "records": 19
+  },
+  {
+    "format": "json",
+    "file": "data\\3. Data Kesehatan IoT, Aset Lapangan & InsidenAlarm\\RoadWorks.json",
+    "records": 5
+  },
+  {
+    "format": "json",
+    "file": "data\\3. Data Kesehatan IoT, Aset Lapangan & InsidenAlarm\\TrafficIncidents.json",
+    "records": 3
+  },
+  {
+    "format": "json",
+    "file": "data\\4. Data Pelanggaran Lalu Lintas (Violations)\\violations_mock.json",
+    "records": 7
+  }
+]

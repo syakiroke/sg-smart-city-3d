@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "road_name",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "TEXTSTRING": "{\\Fdgn000|c0;\\W0.8;SENGKANG WEST DRIVE}", "TEXT_SIZE": 1.499999434968482, "TEXT_ANGLE": 269.5801627198594 }, "geometry": { "type": "Point", "coordinates": [ 103.882912645879827, 1.400939533011146, 0.0 ] } },
+{ "type": "Feature", "properties": { "TEXTSTRING": "{\\Fdgn000|c0;\\W0.8;SELETAR LINK}", "TEXT_SIZE": 1.499999438683254, "TEXT_ANGLE": 271.3712027069048 }, "geometry": { "type": "Point", "coordinates": [ 103.882749425924274, 1.402219583041938, 0.0 ] } }
+]
+}

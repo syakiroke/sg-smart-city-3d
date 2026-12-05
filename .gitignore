@@ -1,0 +1,25 @@
+# Dependencies & build
+node_modules/
+dist/
+build/
+.vite/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Archive & OS junk files
+*.zip
+*.7z
+*.rar
+.DS_Store
+Thumbs.db

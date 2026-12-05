@@ -1,0 +1,21 @@
+{
+"type": "FeatureCollection",
+"name": "road_name",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "TEXTSTRING": "TAMPINES   EXPRESSWAY", "TEXT_SIZE": 1.499999198575134, "TEXT_ANGLE": 352.36978399804673 }, "geometry": { "type": "Point", "coordinates": [ 103.892380013360338, 1.400367938380515, 0.0 ] } },
+{ "type": "Feature", "properties": { "TEXTSTRING": "TAMPINES   EXPRESSWAY", "TEXT_SIZE": 1.499999289351299, "TEXT_ANGLE": 352.19369353883644 }, "geometry": { "type": "Point", "coordinates": [ 103.888935488085778, 1.400838116734288, 0.0 ] } },
+{ "type": "Feature", "properties": { "TEXTSTRING": "TAMPINES   EXPRESSWAY", "TEXT_SIZE": 1.499999352798282, "TEXT_ANGLE": 354.98862312370687 }, "geometry": { "type": "Point", "coordinates": [ 103.886395384505832, 1.40114000275427, 0.0 ] } },
+{ "type": "Feature", "properties": { "TEXTSTRING": "TAMPINES   EXPRESSWAY", "TEXT_SIZE": 1.4999994164375039, "TEXT_ANGLE": 357.89067567989468 }, "geometry": { "type": "Point", "coordinates": [ 103.883719106129007, 1.401266628307102, 0.0 ] } },
+{ "type": "Feature", "properties": { "TEXTSTRING": "TAMPINES   EXPRESSWAY", "TEXT_SIZE": 1.4999996408808429, "TEXT_ANGLE": 1.340153743884708 }, "geometry": { "type": "Point", "coordinates": [ 103.872859390918649, 1.401055100999141, 0.0 ] } },
+{ "type": "Feature", "properties": { "TEXTSTRING": "SELETAR LINK", "TEXT_SIZE": 1.499999435969769, "TEXT_ANGLE": 91.328954527992337 }, "geometry": { "type": "Point", "coordinates": [ 103.882868752248669, 1.403537446663047, 0.0 ] } },
+{ "type": "Feature", "properties": { "TEXTSTRING": "SELETAR LINK", "TEXT_SIZE": 1.4999994389580551, "TEXT_ANGLE": 91.328951311966279 }, "geometry": { "type": "Point", "coordinates": [ 103.882737356374633, 1.403540200432862, 0.0 ] } },
+{ "type": "Feature", "properties": { "TEXTSTRING": "TAMPINES   EXPRESSWAY", "TEXT_SIZE": 1.499999554880322, "TEXT_ANGLE": 1.1864308246484521 }, "geometry": { "type": "Point", "coordinates": [ 103.877338391556222, 1.401161777139641, 0.0 ] } },
+{ "type": "Feature", "properties": { "TEXTSTRING": "TAMPINES   EXPRESSWAY", "TEXT_SIZE": 1.499999416106538, "TEXT_ANGLE": 359.60429801961135 }, "geometry": { "type": "Point", "coordinates": [ 103.88373339533203, 1.401412452177131, 0.0 ] } },
+{ "type": "Feature", "properties": { "TEXTSTRING": "TAMPINES   EXPRESSWAY", "TEXT_SIZE": 1.499999288633947, "TEXT_ANGLE": 352.19369439974571 }, "geometry": { "type": "Point", "coordinates": [ 103.888963548656065, 1.401018324977846, 0.0 ] } },
+{ "type": "Feature", "properties": { "TEXTSTRING": "TAMPINES   EXPRESSWAY", "TEXT_SIZE": 1.499999554880322, "TEXT_ANGLE": 1.186430938422661 }, "geometry": { "type": "Point", "coordinates": [ 103.877338394319821, 1.401309870505287, 0.0 ] } },
+{ "type": "Feature", "properties": { "TEXTSTRING": "TAMPINES   EXPRESSWAY", "TEXT_SIZE": 1.499999641150626, "TEXT_ANGLE": 1.3401534881829189 }, "geometry": { "type": "Point", "coordinates": [ 103.872844544096537, 1.401210762075426, 0.0 ] } },
+{ "type": "Feature", "properties": { "TEXTSTRING": "TAMPINES   EXPRESSWAY", "TEXT_SIZE": 1.4999991985889241, "TEXT_ANGLE": 352.36978417395602 }, "geometry": { "type": "Point", "coordinates": [ 103.892379509988331, 1.400550624447635, 0.0 ] } },
+{ "type": "Feature", "properties": { "TEXTSTRING": "TAMPINES   EXPRESSWAY", "TEXT_SIZE": 1.4999993523738919, "TEXT_ANGLE": 354.98862368933175 }, "geometry": { "type": "Point", "coordinates": [ 103.886412782333025, 1.401291397272619, 0.0 ] } }
+]
+}

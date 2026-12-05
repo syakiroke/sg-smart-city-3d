@@ -1,0 +1,85 @@
+year,road_type,road_length
+2005,Expressway,150
+2005,Arterial Road,594
+2005,Primary Access,455
+2005,Local Access Road,2036
+2006,Expressway,150
+2006,Arterial Road,604
+2006,Primary Access,468
+2006,Local Access Road,2040
+2007,Expressway,153
+2007,Arterial Road,613
+2007,Primary Access,489
+2007,Local Access Road,2042
+2008,Expressway,161
+2008,Arterial Road,621
+2008,Primary Access,500
+2008,Local Access Road,2043
+2009,Expressway,161
+2009,Arterial Road,627
+2009,Primary Access,521
+2009,Local Access Road,2046
+2010,Expressway,161
+2010,Arterial Road,627
+2010,Primary Access,521
+2010,Local Access Road,2047
+2011,Expressway,161
+2011,Arterial Road,645
+2011,Primary Access,557
+2011,Local Access Road,2048
+2012,Expressway,161
+2012,Arterial Road,652
+2012,Primary Access,561
+2012,Local Access Road,2051
+2013,Expressway,164
+2013,Arterial Road,662
+2013,Primary Access,571
+2013,Local Access Road,2055
+2014,Expressway,164
+2014,Arterial Road,698
+2014,Primary Access,578
+2014,Local Access Road,2055
+2015,Expressway,164
+2015,Arterial Road,699
+2015,Primary Access,580
+2015,Local Access Road,2057
+2016,Expressway,164
+2016,Arterial Road,704
+2016,Primary Access,585
+2016,Local Access Road,2059
+2017,Expressway,164
+2017,Arterial Road,704
+2017,Primary Access,576
+2017,Local Access Road,2056
+2018,Expressway,164
+2018,Arterial Road,708
+2018,Primary Access,583
+2018,Local Access Road,2060
+2019,Expressway,164
+2019,Arterial Road,709
+2019,Primary Access,585
+2019,Local Access Road,2062
+2020,Expressway,164
+2020,Arterial Road,712
+2020,Primary Access,585
+2020,Local Access Road,2064
+2021,Expressway,164
+2021,Arterial Road,712
+2021,Primary Access,589
+2021,Local Access Road,2066
+2022,Expressway,167
+2022,Arterial Road,718
+2022,Primary Access,595
+2022,Local Access Road,2066
+2023,Expressway,171
+2023,Arterial Road,721
+2023,Primary Access,602
+2023,Local Access Road,2068
+2024,Expressway,171
+2024,Arterial Road,730
+2024,Primary Access,620
+2024,Local Access Road,2069
+2025,Expressway,171
+2025,Arterial Road,745
+2025,Primary Access,624
+2025,Local Access Road,2071

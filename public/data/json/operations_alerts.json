@@ -1,0 +1,625 @@
+{
+  "generated_at": "2026-11-19T10:17:47.039533+00:00",
+  "summary": {
+    "traffic_incidents_count": 3,
+    "road_works_count": 5,
+    "flood_alerts_count": 19,
+    "evc_batch_count": 1
+  },
+  "traffic_incidents": [
+    {
+      "source": "TrafficIncidents.json",
+      "category": "traffic_incident",
+      "title": "Roadwork",
+      "message": "(12/2)14:42 Roadworks on KJE (towards BKE) before BKE Exit. Avoid lane 2.",
+      "lat": 1.390923508426507,
+      "lon": 103.76543045742648,
+      "raw": {
+        "Type": "Roadwork",
+        "Latitude": 1.390923508426507,
+        "Longitude": 103.76543045742648,
+        "Message": "(12/2)14:42 Roadworks on KJE (towards BKE) before BKE Exit. Avoid lane 2."
+      }
+    },
+    {
+      "source": "TrafficIncidents.json",
+      "category": "traffic_incident",
+      "title": "Roadwork",
+      "message": "(12/2)14:40 Roadworks on AYE (towards MCE) after Jurong Town Hall Exit. Avoid lane 1.",
+      "lat": 1.3228083288625956,
+      "lon": 103.7486545963207,
+      "raw": {
+        "Type": "Roadwork",
+        "Latitude": 1.3228083288625956,
+        "Longitude": 103.7486545963207,
+        "Message": "(12/2)14:40 Roadworks on AYE (towards MCE) after Jurong Town Hall Exit. Avoid lane 1."
+      }
+    },
+    {
+      "source": "TrafficIncidents.json",
+      "category": "traffic_incident",
+      "title": "Roadwork",
+      "message": "(12/2)14:37 Roadworks on Telok Blangah Road (towards Tuas) after Sentosa Gateway. Avoid right lane.",
+      "lat": 1.2655918425973762,
+      "lon": 103.82208988201302,
+      "raw": {
+        "Type": "Roadwork",
+        "Latitude": 1.2655918425973762,
+        "Longitude": 103.82208988201302,
+        "Message": "(12/2)14:37 Roadworks on Telok Blangah Road (towards Tuas) after Sentosa Gateway. Avoid right lane."
+      }
+    }
+  ],
+  "road_works": [
+    {
+      "source": "RoadWorks.json",
+      "category": "road_work",
+      "title": "ADAM ROAD",
+      "message": "",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "EventID": "RMINRM-202002-0176",
+        "StartDate": "2020-02-04",
+        "EndDate": "2020-02-28",
+        "SvcDept": "LAND TRANSPORT AUTHORITY",
+        "RoadName": "ADAM ROAD",
+        "Other": "For details"
+      }
+    },
+    {
+      "source": "RoadWorks.json",
+      "category": "road_work",
+      "title": "ADAM ROAD",
+      "message": "",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "EventID": "RMINRM-202001-1672",
+        "StartDate": "2020-01-23",
+        "EndDate": "2020-02-21",
+        "SvcDept": "PUB - WATER RECLAMATION (NETWORK) DEPT",
+        "RoadName": "ADAM ROAD",
+        "Other": "For details"
+      }
+    },
+    {
+      "source": "RoadWorks.json",
+      "category": "road_work",
+      "title": "ADAM ROAD",
+      "message": "",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "EventID": "RMINRM-202001-1229",
+        "StartDate": "2020-01-16",
+        "EndDate": "2020-03-31",
+        "SvcDept": "LAND TRANSPORT AUTHORITY",
+        "RoadName": "ADAM ROAD",
+        "Other": "For details"
+      }
+    },
+    {
+      "source": "RoadWorks.json",
+      "category": "road_work",
+      "title": "ADAM ROAD",
+      "message": "",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "EventID": "RMINRM-201907-0234",
+        "StartDate": "2019-07-04",
+        "EndDate": "2020-07-03",
+        "SvcDept": "SINGTEL - MANAGED SERVICES MGT  and  CABLE OPERATIONS",
+        "RoadName": "ADAM ROAD",
+        "Other": "For details"
+      }
+    },
+    {
+      "source": "RoadWorks.json",
+      "category": "road_work",
+      "title": "ADAM ROAD",
+      "message": "",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "EventID": "RMAPP-201804-0418",
+        "StartDate": "2018-04-16",
+        "EndDate": "2020-09-30",
+        "SvcDept": "PRIVATE",
+        "RoadName": "ADAM ROAD",
+        "Other": "For details"
+      }
+    }
+  ],
+  "flood_alerts": [
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "[FLASH FLOOD OCCURRED] Flash flood at Jalan Mastuli. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1419 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17612003774680-PUBCON-DYOONG",
+        "dateTime": "2025-10-23T14:19:37+08:00",
+        "msgType": "Alert",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-10-24T14:19:37+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "[FLASH FLOOD OCCURRED] Flash flood at Jalan Mastuli. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1419 hours.",
+        "instruction": "Please avoid this area for the next one (1) hour",
+        "areaDesc": "Jalan Mastuli, Singapore",
+        "circle": "1.35479,103.88611 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "Flash flood subsided at Jalan Mastuli. Issued 1423 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17612006311590-PUBCON-DYOONG",
+        "dateTime": "2025-10-23T14:23:51+08:00",
+        "msgType": "Cancel",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-10-23T14:23:51+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "Flash flood subsided at Jalan Mastuli. Issued 1423 hours.",
+        "instruction": "Flood subsided",
+        "areaDesc": "Jalan Mastuli, Singapore",
+        "circle": "1.35479,103.88611 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "[FLASH FLOOD OCCURRED] Flash flood at Jalan Mastuli. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1604 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17618978859002-HONGYU",
+        "dateTime": "2025-10-31T16:04:45+08:00",
+        "msgType": "Alert",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-11-01T16:04:45+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "[FLASH FLOOD OCCURRED] Flash flood at Jalan Mastuli. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1604 hours.",
+        "instruction": "Please avoid this area for the next one (1) hour",
+        "areaDesc": "Jalan Mastuli, Singapore",
+        "circle": "1.35479,103.88611 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "[FLASH FLOOD OCCURRED] Flash flood at Jalan Mastuli. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1605 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17618979459542-HANMEI",
+        "dateTime": "2025-10-31T16:05:45+08:00",
+        "msgType": "Alert",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-11-01T16:05:45+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "[FLASH FLOOD OCCURRED] Flash flood at Jalan Mastuli. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1605 hours.",
+        "instruction": "Please avoid this area for the next one (1) hour",
+        "areaDesc": "Jalan Mastuli, Singapore",
+        "circle": "1.35479,103.88611 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "Flash flood subsided at Jalan Mastuli. Issued 1606 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17618979812132-HONGYU",
+        "dateTime": "2025-10-31T16:06:21+08:00",
+        "msgType": "Cancel",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-10-31T16:06:21+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "Flash flood subsided at Jalan Mastuli. Issued 1606 hours.",
+        "instruction": "Flood subsided",
+        "areaDesc": "Jalan Mastuli, Singapore",
+        "circle": "1.35479,103.88611 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "[FLASH FLOOD OCCURRED] Flash flood at Punggol Field Walk. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1619 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17618987930042-HANMEI",
+        "dateTime": "2025-10-31T16:19:53+08:00",
+        "msgType": "Alert",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-11-01T16:19:53+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "[FLASH FLOOD OCCURRED] Flash flood at Punggol Field Walk. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1619 hours.",
+        "instruction": "Please avoid this area for the next one (1) hour",
+        "areaDesc": "Punggol Field Walk, Singapore",
+        "circle": "1.39189,103.91251 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "Flash flood subsided at Punggol Field Walk. Issued 1621 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17618988609172-HANMEI",
+        "dateTime": "2025-10-31T16:21:00+08:00",
+        "msgType": "Cancel",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-10-31T16:21:00+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "Flash flood subsided at Punggol Field Walk. Issued 1621 hours.",
+        "instruction": "Flood subsided",
+        "areaDesc": "Punggol Field Walk, Singapore",
+        "circle": "1.39189,103.91251 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "[FLASH FLOOD OCCURRED] Flash flood at STREET A. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1450 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17640534428390-PUBCON-DYOONG",
+        "dateTime": "2025-11-25T14:50:42+08:00",
+        "msgType": "Alert",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-11-26T14:50:42+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "[FLASH FLOOD OCCURRED] Flash flood at STREET A. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1450 hours.",
+        "instruction": "Please avoid this area for the next one (1) hour",
+        "areaDesc": "STREET A, Singapore",
+        "circle": "1.34895,103.94189 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "Flash flood subsided at STREET A. Issued 1528 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17640556889780-PUBCON-DYOONG",
+        "dateTime": "2025-11-25T15:28:09+08:00",
+        "msgType": "Cancel",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-11-25T15:28:09+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "Flash flood subsided at STREET A. Issued 1528 hours.",
+        "instruction": "Flood subsided",
+        "areaDesc": "STREET A, Singapore",
+        "circle": "1.34895,103.94189 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "Flash flood subsided at STREET A. Issued 1541 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17640564698800-PUBCON-DYOONG",
+        "dateTime": "2025-11-25T15:41:09+08:00",
+        "msgType": "Cancel",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-11-25T15:41:09+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "Flash flood subsided at STREET A. Issued 1541 hours.",
+        "instruction": "Flood subsided",
+        "areaDesc": "STREET A, Singapore",
+        "circle": "1.34895,103.94189 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "[FLASH FLOOD OCCURRED] Flash flood at Aljunied Road. Please avoid the area. PUB officers have been deployed to render assistance. Issued 0938 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17641210995472-PUBCON-DYOONG",
+        "dateTime": "2025-11-26T09:38:19+08:00",
+        "msgType": "Alert",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-11-27T09:38:19+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "[FLASH FLOOD OCCURRED] Flash flood at Aljunied Road. Please avoid the area. PUB officers have been deployed to render assistance. Issued 0938 hours.",
+        "instruction": "Please avoid this area for the next one (1) hour",
+        "areaDesc": "Aljunied Road, Singapore",
+        "circle": "1.31803,103.88193 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "[FLASH FLOOD OCCURRED] Flash flood at Mountbatten Road. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1502 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17642269698552-PUBCON-DYOONG",
+        "dateTime": "2025-11-27T15:02:49+08:00",
+        "msgType": "Alert",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-11-28T15:02:49+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "[FLASH FLOOD OCCURRED] Flash flood at Mountbatten Road. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1502 hours.",
+        "instruction": "Please avoid this area for the next one (1) hour",
+        "areaDesc": "Mountbatten Road, Singapore",
+        "circle": "1.30717,103.88031 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "Flash flood subsided at Mountbatten Road. Issued 1534 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17642288587242-PUBCON-DYOONG",
+        "dateTime": "2025-11-27T15:34:18+08:00",
+        "msgType": "Cancel",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-11-27T15:34:18+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "Flash flood subsided at Mountbatten Road. Issued 1534 hours.",
+        "instruction": "Flood subsided",
+        "areaDesc": "Mountbatten Road, Singapore",
+        "circle": "1.30717,103.88031 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "[FLASH FLOOD OCCURRED] Flash flood at East Coast Road. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1850 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17647590327134-PUBCON-PANMAD",
+        "dateTime": "2025-12-03T18:50:32+08:00",
+        "msgType": "Alert",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-12-04T18:50:32+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "[FLASH FLOOD OCCURRED] Flash flood at East Coast Road. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1850 hours.",
+        "instruction": "Please avoid this area for the next one (1) hour",
+        "areaDesc": "East Coast Road, Singapore",
+        "circle": "1.30899,103.91244 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "[FLASH FLOOD OCCURRED] Flash flood at Thomson Road slip rd to Olive Road. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1731 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17651862835692-PUBCON-PANMAD",
+        "dateTime": "2025-12-08T17:31:23+08:00",
+        "msgType": "Alert",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-12-09T17:31:23+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "[FLASH FLOOD OCCURRED] Flash flood at Thomson Road slip rd to Olive Road. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1731 hours.",
+        "instruction": "Please avoid this area for the next one (1) hour",
+        "areaDesc": "Thomson Road, Singapore",
+        "circle": "1.33762,103.83726 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "[FLASH FLOOD OCCURRED] Flash flood at junction of East Coast Road and Frankel Avenue. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1604 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17658722648442-PUBCON-PANMAD",
+        "dateTime": "2025-12-16T16:04:24+08:00",
+        "msgType": "Alert",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-12-17T16:04:24+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "[FLASH FLOOD OCCURRED] Flash flood at junction of East Coast Road and Frankel Avenue. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1604 hours.",
+        "instruction": "Please avoid this area for the next one (1) hour",
+        "areaDesc": "Junction of East Coast Road And Frankel Avenue, Singapore",
+        "circle": "1.30899,103.91244 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "Flash flood subsided at junction of East Coast Road and Frankel Avenue. Issued 1605 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17658723191902-PUBCON-PANMAD",
+        "dateTime": "2025-12-16T16:05:19+08:00",
+        "msgType": "Cancel",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-12-16T16:05:19+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "Flash flood subsided at junction of East Coast Road and Frankel Avenue. Issued 1605 hours.",
+        "instruction": "Flood subsided",
+        "areaDesc": "Junction of East Coast Road And Frankel Avenue, Singapore",
+        "circle": "1.30899,103.91244 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "[FLASH FLOOD OCCURRED] Flash flood at Thomson Road slip road to Olive Road. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1625 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17658735484752-PUBCON-PANMAD",
+        "dateTime": "2025-12-16T16:25:48+08:00",
+        "msgType": "Alert",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-12-17T16:25:48+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "[FLASH FLOOD OCCURRED] Flash flood at Thomson Road slip road to Olive Road. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1625 hours.",
+        "instruction": "Please avoid this area for the next one (1) hour",
+        "areaDesc": "At Thomson Road Slip Road To Olive Road, Singapore",
+        "circle": "1.33762,103.83726 0.05",
+        "status": "Actual"
+      }
+    },
+    {
+      "source": "PubFloodAlerts.json",
+      "category": "flood_alert",
+      "title": "flood_alert",
+      "message": "[FLASH FLOOD OCCURRED] Flash flood at junction of East Coast Road and Frankel Avenue. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1628 hours.",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "alertId": "2.49.0.0.702.2-BCM-17658736854402-PUBCON-PANMAD",
+        "dateTime": "2025-12-16T16:28:05+08:00",
+        "msgType": "Alert",
+        "event": "Flood",
+        "responseType": "Avoid",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "expires": "2025-12-17T16:28:05+08:00",
+        "senderName": "PUB",
+        "headline": "Flash Flood Alert",
+        "description": "[FLASH FLOOD OCCURRED] Flash flood at junction of East Coast Road and Frankel Avenue. Please avoid the area. PUB officers have been deployed to render assistance. Issued 1628 hours.",
+        "instruction": "Please avoid this area for the next one (1) hour",
+        "areaDesc": "Junction of East Coast Road And Frankel Avenue, Singapore",
+        "circle": "1.30899,103.91244 0.05",
+        "status": "Actual"
+      }
+    }
+  ],
+  "evc_batch": [
+    {
+      "source": "EVCBatch.json",
+      "category": "ev_batch",
+      "title": "ev_batch",
+      "message": "",
+      "lat": null,
+      "lon": null,
+      "raw": {
+        "Link": "https://dmprod-datasets.s3.ap-southeast-1.amazonaws.com/ev-batch/2026-02-04/EVBatch-20260204132507.json?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEEUaDmFwLXNvdXRoZWFzdC0xIkYwRAIgWwC0Kt1AgpCpmBUA3RrfGIx%2FGsugNYfpJM8LNhVcL5ICIEr988r9XxlRj0OppIR90khFW1ebGf9jEl0qeqBu2zr6KsIFCA4QBBoMMzQwNjQ1MzgxMzA0IgzlDFmX0mHEaYGrmC4qnwVgSRn6evNwuOM3q3q%2BMn9vch7YkSK8NH0%2F%2BLpox3zUqlxF%2B0NMlZavWTj8F91W%2B5cwKjY59zszx%2BMMueuztLQ3K8OfW85Iqs%2FYLBQIdKDfmJMp%2FQ1nCge%2FzBbPCRjG3fFsk0m%2FYYhWPi28f7zIbqL6%2B0Tj7PouCAOq5lH1i8nZh3I9TILzx9CClrmukoCA89HBfVzTv9ItCpExcB6Uf9uwiy8izYTCUCcO6vKRJGYkMXNcZgysQiP2Yd6PWbUw4Ou%2BCsEsQFff4KKw7iZT7fkoSldT1Nk7%2FmvZwW%2B5DSXaMIZ5657xStBSQsLgOeRZydC0AePE%2FY13sjFgHW%2By4EUYRqdud04ZI0OgFyO%2FRqkvQAltYGOQ2GNtL8K%2FXQCGXHWY%2B0CKXSVHgPVQW3YtHNn%2ByEMjPqaxcYYzDXsG6UXMELRg7V6ZCmqAT%2BVgEt%2FwNhxDNLO4Fe47ka4QtVubITQDvZgBPwp0IFs4Av1fwB4iC1BrIR1O2h9yrRzeb5Khu9N%2FW1n5Gx04oUhwAXHDN4Xu2AFTJ%2FrAUAgfNy%2FruDXDo5usrWdls4YMlNDP2SdvjRUZEWelf7Zh9D177zFNPKUNTc0MKbPJqQMXdIl0R2KUYNBXKEIVvTK6yNLWCM8ev1Ed98x3J5eqOaov%2FBZf1dznrBXqrL6V95jyHTH6JRwXyvhuTr51rI9n6jqiammZ68dBoUsMTNWD9rqM5I5Vh2kIh%2BeFyaFBd%2F%2FrmLpo7Zptb7Clu3w8EaKM%2FxCd1wZRhz2RStnzhNWkdA0wS6w5SqpCr9ucSi4Oma2tZxsxyYGN7vn%2Fa3RqZDNCrdzG9sKERZZ2klHZfJACo1zGDSnTfbdVE07Myd%2B%2FG5Nu4sb7oivwX1JgyoLDfrgb0lFU0IA5%2BjCWk4vMBjqyAdPaf7RSPKimixjmLWfg4IZNrs%2BrEd0rhehwvFMm41%2B0mzw7h2%2Fx5HOh7%2F1kpZ4ARUaBOWAnXYemXsIX66Jri0nnqbMvfENY8WNET8r8aLXP8BuQ0NYKCF5a4791lbabECD6dDbxBtl9q8exzLUeoKXN2djvzP4dhnDy1%2F831BWl6QDLjmjSr%2BePLlagUT3MeDgFU%2B2LZd87manWvu9fI61V8O7CRkFUClyuTEj2Vl6Z3N8%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260204T052819Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAU6UAMAS4E3BSESCJ%2F20260204%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Signature=0b876f36abe92cab20eb6f854c327772b0669141f9f3f6577abd536e8279ba45"
+      }
+    }
+  ]
+}
