@@ -9,8 +9,12 @@ PROJECT_ROOT = Path(__file__).resolve().parent
 
 SOURCE_DIRS = [
     PROJECT_ROOT / "data" / "1. Data Spasial & Referensi Master (Statis  Periodik)",
-    PROJECT_ROOT / "data" / "2. Data Lalu Lintas & Kecepatan Realtime" / "Geospatial",
-    PROJECT_ROOT / "data" / "2. Data Lalu Lintas & Kecepatan Realtime" / "Facts & Figures",
+    PROJECT_ROOT / "data" / "2. Data Lalu Lintas & Kecepatan Realtime" / "Facts & Figures" / "Electric Vehicles and Charging Points",
+    PROJECT_ROOT / "data" / "2. Data Lalu Lintas & Kecepatan Realtime" / "Facts & Figures" / "Road Infrastructure" / "Street Lighting",
+    PROJECT_ROOT / "data" / "2. Data Lalu Lintas & Kecepatan Realtime" / "Facts & Figures" / "Road Infrastructure" / "Total Kilometer of Cycling Path",
+    PROJECT_ROOT / "data" / "2. Data Lalu Lintas & Kecepatan Realtime" / "Facts & Figures" / "Road Infrastructure" / "Total Kilometer of Roads",
+    PROJECT_ROOT / "data" / "2. Data Lalu Lintas & Kecepatan Realtime" / "Geospatial" / "Planned Road Changes" / "Shapefile",
+    PROJECT_ROOT / "data" / "2. Data Lalu Lintas & Kecepatan Realtime" / "Geospatial" / "Planned Road Changes" / "ShapeFile(Interim)-NewSeletarLinkFlyover_22Jan2024",
     PROJECT_ROOT / "data" / "3. Data Kesehatan IoT, Aset Lapangan & InsidenAlarm" / "EVCBatch",
     PROJECT_ROOT / "data" / "3. Data Kesehatan IoT, Aset Lapangan & InsidenAlarm" / "PubFloodAlerts",
     PROJECT_ROOT / "data" / "4. Data Pelanggaran Lalu Lintas (Violations)",

@@ -1,0 +1,18 @@
+{
+  "ev_charging_points_sep_2026": {
+    "file": "/data/json/ev_charging_points_sep_2026.json",
+    "records": 11489
+  },
+  "annual_street_lighting": {
+    "file": "/data/json/annual_street_lighting.json",
+    "records": 7
+  },
+  "yearly_cycling_paths": {
+    "file": "/data/json/yearly_cycling_paths.json",
+    "records": 7
+  },
+  "yearly_road_length": {
+    "file": "/data/json/yearly_road_length.json",
+    "records": 84
+  }
+}
